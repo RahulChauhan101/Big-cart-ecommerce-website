@@ -21,7 +21,7 @@ const Navbar = ({ onSearch }) => {
   return (
     <nav className="bg-amber-50 p-4 shadow-md sticky top-0 z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        {/* Logo */}
+      
         <Link to="/" className="flex items-center gap-3">
           <img
             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZj6WNrw6o1eh0Z84fAxIO0M-RMMoN1W3aeQ&s"

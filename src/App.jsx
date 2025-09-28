@@ -1,8 +1,6 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./Navbar/Navbar";
-
-// Import pages from the pages folder
 import Home from "./Navbar/Page/Home";
 import CheckoutPage from "./Navbar/Page/CheckoutPage"
 import Cart from "./Navbar/Page/Cart";

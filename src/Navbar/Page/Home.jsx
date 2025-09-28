@@ -12,20 +12,19 @@ const Home = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [cart, setCart] = useState([]);
 
-  // Load cart from localStorage on mount
+
   useEffect(() => {
     const storedCart = JSON.parse(localStorage.getItem("cart")) || [];
     setCart(storedCart);
   }, []);
 
-  // Save cart to localStorage whenever cart changes
+
   useEffect(() => {
     localStorage.setItem("cart", JSON.stringify(cart));
-    // Optional: dispatch event to update Navbar count immediately
     window.dispatchEvent(new Event("storage"));
   }, [cart]);
 
-  // Handlers
+  
   const handleCategoryClick = (name) => setSelectedCategory(name);
   const handleColorClick = (productId, index) =>
     setSelectedColors({ ...selectedColors, [productId]: index });

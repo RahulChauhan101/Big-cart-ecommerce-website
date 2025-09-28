@@ -202,9 +202,5 @@ export  const data = {
       "description": "Stylish leatherette handbag with multiple compartments.",
       "ratings": { "average": 4.5, "count": 140 }
     },
-    
-    
-
-      // Add remaining products as needed...
     ],
   };

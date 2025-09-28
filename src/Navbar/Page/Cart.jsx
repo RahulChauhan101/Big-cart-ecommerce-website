@@ -5,7 +5,7 @@ const Cart = () => {
   const [cartItems, setCartItems] = useState([]);
   const navigate = useNavigate();
 
-  // Load cart from localStorage
+  
   useEffect(() => {
     const storedCart = JSON.parse(localStorage.getItem("cart")) || [];
     setCartItems(storedCart);
@@ -48,7 +48,7 @@ const Cart = () => {
   const totalDiscount = totalOriginalPrice - totalPrice;
 
   const handleCheckout = () => {
-    navigate("/checkout"); // Navigate to CheckoutPage
+    navigate("/checkout"); 
   };
 
   return (
